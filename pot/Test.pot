@@ -1,0 +1,9 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2026-12-22 00:00\n"
+"X-Crowdin-SourceKey: msgstr\n"
+"Language-Team: buildingSMART community\n"
+
+msgid "Test"
+msgstr "This is a test."
